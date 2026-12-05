@@ -1,0 +1,6 @@
+shapely>=2.0
+numpy
+ezdxf
+fonttools
+trimesh
+mapbox-earcut

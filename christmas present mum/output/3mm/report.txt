@@ -1,0 +1,20 @@
+Taschentuchbox  |  Material 3 mm  |  Kerf 0.1 mm
+Innenraum 241.5 x 121.5 x 66.5 mm   Aussen 253.5 x 133.5 x 78.5 mm
+
+[PASS] Aussenmasse: zusammengebaut 253.50 x 133.50 x 78.50 mm (Soll 253.50 x 133.50 x 78.50)
+[PASS] Packung passt (Maximalmass): 24.0 x 12.0 x 6.5 cm; Luft L 1.5 / B 1.5 / H 1.5 mm
+[PASS] Packung passt (kleinste Variante): 23.0 x 11.5 x 6.5 cm; Luft L 11.5 / B 6.5 / H 1.5 mm
+[PASS] Entnahmeöffnung: 18.3 x 4.8 cm, frei sichtbar
+[PASS] Keine Überschneidung der Teile: alle 36 Teilepaare kollisionsfrei
+[PASS] Nasen füllen alle Kanten: Restspalt 0.00 mm^3 (erwartet 0.00 bei fit=0.0 mm); 16 Nasen insgesamt
+[PASS] Zusammenbau möglich: linke/rechte Wand stellen, Vorder-/Rückwand seitlich auf beide Nasen, Wandring von oben auf den Boden, Leisten A, C, B von oben, Deckel von der Türseite
+[PASS] Deckel hält (Tücher ziehen): hebt nicht ab (gesperrt von rail_b), Anschlag ok, seitlich geführt ok, Schiebeweg nach Tür frei; Spiel vertikal 0.00 / seitlich 0.15 / Anschlag 0.30 mm
+[PASS] Schnapper: Rastnase 0.50 mm, Auslenkung des Federarms 0.35 mm, Randfaserdehnung ca. 0.20 % (Sperrholz bricht ab ca. 0.6-1 %); Mulde 0.45 mm tief. Im Realtest feinjustieren.
+[PASS] Obere Nasen unsichtbar: 6 geschlossene Schlitze in Leiste A (Soll 6), von Leiste C abgedeckt: ja; Nasenende bündig mit Oberseite von A
+[PASS] Bodenplatte: rechteckiger Rand, Nasen in geschlossenen Löchern: Aussenrand rechteckig, 6 geschlossene Löcher (Soll 6)
+[PASS] Wandnasen mittig an der Kante: 4 Nasen, Abweichung von der Kantenmitte 0.000 mm (Nasenhöhe 34.0 mm)
+[PASS] Wandnasen gewölbt, höchstens Überstand: Nasen stehen 3.00 mm vor die Aussenfläche der langen Wand (Bogenhöhe 3.00, Überstand von Boden/Deckel 3.00 mm)
+[PASS] Nasenbreite: 24.0 - 34.0 mm bei 3.0 mm Material (empfohlen >= 1.5 x Dicke)
+[PASS] Stege / Details lasergerecht: kein Holzsteg < 1.2 mm, keine losen Teile
+[PASS] Schnittlänge: 19.13 m Schnittweg, 1149 cm^2 Holz (Kerf-Versatz 0.05 mm je Seite)
+[WARN] Blattbedarf: 600 x 300 mm: 2 Blatt/Blätter nötig

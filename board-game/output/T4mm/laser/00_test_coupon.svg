@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="190.00mm" height="62.00mm" viewBox="0 0 190.00 62.00">
+<title>test coupon</title>
+
+<g id="GUIDE_do_not_cut" inkscape:groupmode="layer" inkscape:label="GUIDE (do not cut)" fill="none" stroke="#9a9a9a" stroke-width="0.2" stroke-dasharray="2,2">
+<text x="11.0" y="55.0" font-size="3.2" fill="#9a9a9a" stroke="none" font-family="DejaVu Sans, sans-serif">-0.15</text>
+<text x="36.0" y="55.0" font-size="3.2" fill="#9a9a9a" stroke="none" font-family="DejaVu Sans, sans-serif">-0.05</text>
+<text x="61.0" y="55.0" font-size="3.2" fill="#9a9a9a" stroke="none" font-family="DejaVu Sans, sans-serif">+0.00</text>
+<text x="86.0" y="55.0" font-size="3.2" fill="#9a9a9a" stroke="none" font-family="DejaVu Sans, sans-serif">+0.05</text>
+<text x="111.0" y="55.0" font-size="3.2" fill="#9a9a9a" stroke="none" font-family="DejaVu Sans, sans-serif">+0.10</text>
+<text x="136.0" y="55.0" font-size="3.2" fill="#9a9a9a" stroke="none" font-family="DejaVu Sans, sans-serif">+0.20</text>
+<text x="161.0" y="55.0" font-size="3.2" fill="#9a9a9a" stroke="none" font-family="DejaVu Sans, sans-serif">+0.30</text>
+<text x="5.0" y="59.0" font-size="3.2" fill="#9a9a9a" stroke="none" font-family="DejaVu Sans, sans-serif">JOINT TEST  T=4.0 mm  kerf=0.15 mm.  Push a strip of your wood into each slot: pick the number that fits snugly -> FIT = that value.</text>
+</g>
+<g id="ENGRAVE_raster_black" inkscape:groupmode="layer" inkscape:label="ENGRAVE raster (black)" fill="#000000" stroke="none" fill-rule="evenodd">
+</g>
+<g id="ENGRAVE_vector_blue" inkscape:groupmode="layer" inkscape:label="ENGRAVE vector (blue)" fill="none" stroke="#0000ff" stroke-width="0.1">
+</g>
+<g id="CUT_red" inkscape:groupmode="layer" inkscape:label="CUT (red)" fill="none" stroke="#ff0000" stroke-width="0.1" fill-rule="evenodd">
+<path d="M4.925,50.075 L4.925,27.925 L27.075,27.925 L27.075,50.075 L17.850,50.075 L17.850,41.075 L14.150,41.075 L14.150,50.075 Z"/>
+<path d="M29.925,50.075 L29.925,27.925 L52.075,27.925 L52.075,50.075 L42.900,50.075 L42.900,41.075 L39.100,41.075 L39.100,50.075 Z"/>
+<path d="M54.925,50.075 L54.925,27.925 L77.075,27.925 L77.075,50.075 L67.925,50.075 L67.925,41.075 L64.075,41.075 L64.075,50.075 Z"/>
+<path d="M79.925,50.075 L79.925,27.925 L102.075,27.925 L102.075,50.075 L92.950,50.075 L92.950,41.075 L89.050,41.075 L89.050,50.075 Z"/>
+<path d="M104.925,50.075 L104.925,27.925 L127.075,27.925 L127.075,50.075 L117.975,50.075 L117.975,41.075 L114.025,41.075 L114.025,50.075 Z"/>
+<path d="M129.925,50.075 L129.925,27.925 L152.075,27.925 L152.075,50.075 L143.025,50.075 L143.025,41.075 L138.975,41.075 L138.975,50.075 Z"/>
+<path d="M154.925,50.075 L154.925,27.925 L177.075,27.925 L177.075,50.075 L168.075,50.075 L168.075,41.075 L163.925,41.075 L163.925,50.075 Z"/>
+<path d="M19.075,20.075 L4.925,20.075 L4.925,7.925 L19.075,7.925 Z"/>
+<path d="M39.075,20.075 L24.925,20.075 L24.925,7.925 L39.075,7.925 Z"/>
+<path d="M59.075,20.075 L44.925,20.075 L44.925,7.925 L59.075,7.925 Z"/>
+</g>
+</svg>

@@ -1,0 +1,92 @@
+{
+ "summary": {
+  "thickness": 4.0,
+  "kerf": 0.15,
+  "outer_mm": [
+   313.0,
+   226.0,
+   64.2
+  ],
+  "inner_mm": [
+   305.0,
+   218.0,
+   34.0
+  ],
+  "pad_mm": [
+   297.0,
+   210.0
+  ],
+  "pad_space_h": 14.0,
+  "lid_mm": [
+   305.6,
+   211.2
+  ],
+  "cells_per_row": 4,
+  "rows": 7
+ },
+ "sheets": {
+  "box": [
+   {
+    "name": "box_sheet_01",
+    "parts": 18
+   },
+   {
+    "name": "box_sheet_02",
+    "parts": 2
+   }
+  ],
+  "tokens_all": [
+   {
+    "name": "tokens_ALL_colours_01",
+    "parts": 196
+   }
+  ],
+  "tokens_austria": [
+   {
+    "name": "tokens_austria_01",
+    "parts": 28
+   }
+  ],
+  "tokens_england": [
+   {
+    "name": "tokens_england_01",
+    "parts": 28
+   }
+  ],
+  "tokens_france": [
+   {
+    "name": "tokens_france_01",
+    "parts": 28
+   }
+  ],
+  "tokens_germany": [
+   {
+    "name": "tokens_germany_01",
+    "parts": 28
+   }
+  ],
+  "tokens_italy": [
+   {
+    "name": "tokens_italy_01",
+    "parts": 28
+   }
+  ],
+  "tokens_russia": [
+   {
+    "name": "tokens_russia_01",
+    "parts": 28
+   }
+  ],
+  "tokens_turkey": [
+   {
+    "name": "tokens_turkey_01",
+    "parts": 28
+   }
+  ]
+ },
+ "lid_stock_mm": [
+  321.8,
+  227.3
+ ],
+ "checks": []
+}

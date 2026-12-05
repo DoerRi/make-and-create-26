@@ -1,0 +1,153 @@
+{
+ "summary": {
+  "thickness": 3.0,
+  "kerf": 0.15,
+  "outer_mm": [
+   311.0,
+   224.0,
+   52.2
+  ],
+  "inner_mm": [
+   305.0,
+   218.0,
+   26.0
+  ],
+  "pad_mm": [
+   297.0,
+   210.0
+  ],
+  "pad_space_h": 14.0,
+  "lid_mm": [
+   304.6,
+   211.2
+  ],
+  "cells_per_row": 4,
+  "rows": 7
+ },
+ "sheets": {
+  "box": [
+   {
+    "name": "box_sheet_01",
+    "parts": 18
+   },
+   {
+    "name": "box_sheet_02",
+    "parts": 2
+   }
+  ],
+  "tokens_all": [
+   {
+    "name": "tokens_ALL_colours_01",
+    "parts": 196
+   }
+  ],
+  "tokens_austria": [
+   {
+    "name": "tokens_austria_01",
+    "parts": 28
+   }
+  ],
+  "tokens_england": [
+   {
+    "name": "tokens_england_01",
+    "parts": 28
+   }
+  ],
+  "tokens_france": [
+   {
+    "name": "tokens_france_01",
+    "parts": 28
+   }
+  ],
+  "tokens_germany": [
+   {
+    "name": "tokens_germany_01",
+    "parts": 28
+   }
+  ],
+  "tokens_italy": [
+   {
+    "name": "tokens_italy_01",
+    "parts": 28
+   }
+  ],
+  "tokens_russia": [
+   {
+    "name": "tokens_russia_01",
+    "parts": 28
+   }
+  ],
+  "tokens_turkey": [
+   {
+    "name": "tokens_turkey_01",
+    "parts": 28
+   }
+  ]
+ },
+ "lid_stock_mm": [
+  320.8,
+  227.3
+ ],
+ "checks": [
+  {
+   "name": "All outlines valid, single piece, no feature thinner than ~0.9 mm",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Every part fits on the 600 x 400 mm laser bed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Pieces / cards / A4 pad fit: cells, ledge opening, card well, interior",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Tokens: symbols inside the tokens, 28 stacks fit their cells (and the ledge window)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Lid slides out to the right (both sides up), is captured by the lip, flip-symmetric; rests on 2928 mm2 of ledge",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A4 pad (297 x 210 mm) slides in/out to the right, clear of everything",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Wall tabs engage the bottom plate and the ledge, spacer and lip frames",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "All shell parts are connected through joints (one rigid body once glued)",
+   "ok": true,
+   "detail": "loose: []"
+  },
+  {
+   "name": "No two parts of the assembled box overlap (1225 pairs, res 0.15 mm)",
+   "ok": true,
+   "detail": "worst overlap 0.00 mm3 "
+  },
+  {
+   "name": "Build order is collision-free (50 insertion moves simulated)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Every piece stack can be lifted out through the ledge opening (28 stacks)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Laser sheets: 10 sheets, 412 cut outlines, none overlapping / outside / too close",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

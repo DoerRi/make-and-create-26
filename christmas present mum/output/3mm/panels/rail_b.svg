@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="257.6mm" height="137.6mm" viewBox="0 0 257.6 137.6">
+<!-- Ebenen/Farben: ROT = schneiden, BLAU = Linie gravieren, SCHWARZ = Fläche gravieren. Einheit mm. -->
+<g id="ENGRAVE" fill="#000000" fill-rule="evenodd" stroke="none">
+</g>
+<g id="SCORE" fill="none" stroke="#0000ff" stroke-width="0.1">
+</g>
+<g id="CUT" fill="none" stroke="#ff0000" stroke-width="0.1">
+<path d="M255.6 135.6 L2 135.6 L2 2 L255.6 2 L255.6 14.1 L14.1 14.1 L14.1 123.5 L255.6 123.5 Z"/>
+</g></svg>

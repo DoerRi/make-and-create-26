@@ -1,0 +1,2887 @@
+{
+ "parts": [
+  {
+   "name": "bottom",
+   "kind": "structure",
+   "colour": null,
+   "material": "wood",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     313.0,
+     226.0,
+     4.0
+    ]
+   ]
+  },
+  {
+   "name": "wall_front",
+   "kind": "structure",
+   "colour": null,
+   "material": "wood",
+   "origin": [
+    0,
+    4.0,
+    0
+   ],
+   "bounds": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     313.0,
+     4.0,
+     64.2
+    ]
+   ]
+  },
+  {
+   "name": "wall_back",
+   "kind": "structure",
+   "colour": null,
+   "material": "wood",
+   "origin": [
+    0,
+    226.0,
+    0
+   ],
+   "bounds": [
+    [
+     0.0,
+     222.0,
+     0.0
+    ],
+    [
+     313.0,
+     226.0,
+     64.2
+    ]
+   ]
+  },
+  {
+   "name": "wall_left",
+   "kind": "structure",
+   "colour": null,
+   "material": "wood",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     4.0,
+     226.0,
+     64.2
+    ]
+   ]
+  },
+  {
+   "name": "wall_right",
+   "kind": "structure",
+   "colour": null,
+   "material": "wood",
+   "origin": [
+    309.0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     309.0,
+     0.0,
+     0.0
+    ],
+    [
+     313.0,
+     226.0,
+     38.0
+    ]
+   ]
+  },
+  {
+   "name": "ledge_frame",
+   "kind": "frame",
+   "colour": null,
+   "material": "wood",
+   "origin": [
+    0,
+    0,
+    52.0
+   ],
+   "bounds": [
+    [
+     0.0,
+     0.0,
+     52.0
+    ],
+    [
+     313.0,
+     226.0,
+     56.0
+    ]
+   ]
+  },
+  {
+   "name": "spacer_frame",
+   "kind": "frame",
+   "colour": null,
+   "material": "wood",
+   "origin": [
+    0,
+    0,
+    56.0
+   ],
+   "bounds": [
+    [
+     0.0,
+     0.0,
+     56.0
+    ],
+    [
+     313.0,
+     226.0,
+     60.0
+    ]
+   ]
+  },
+  {
+   "name": "lip_frame",
+   "kind": "frame",
+   "colour": null,
+   "material": "wood",
+   "origin": [
+    0,
+    0,
+    60.2
+   ],
+   "bounds": [
+    [
+     0.0,
+     0.0,
+     60.2
+    ],
+    [
+     313.0,
+     226.0,
+     64.2
+    ]
+   ]
+  },
+  {
+   "name": "div_col_1",
+   "kind": "crate",
+   "colour": null,
+   "material": "wood",
+   "origin": [
+    27.5,
+    4.2,
+    4.0
+   ],
+   "bounds": [
+    [
+     27.5,
+     4.2,
+     4.0
+    ],
+    [
+     31.5,
+     221.8,
+     38.0
+    ]
+   ]
+  },
+  {
+   "name": "div_col_2",
+   "kind": "crate",
+   "colour": null,
+   "material": "wood",
+   "origin": [
+    48.0,
+    4.2,
+    4.0
+   ],
+   "bounds": [
+    [
+     48.0,
+     4.2,
+     4.0
+    ],
+    [
+     52.0,
+     221.8,
+     38.0
+    ]
+   ]
+  },
+  {
+   "name": "div_col_3",
+   "kind": "crate",
+   "colour": null,
+   "material": "wood",
+   "origin": [
+    74.5,
+    4.2,
+    4.0
+   ],
+   "bounds": [
+    [
+     74.5,
+     4.2,
+     4.0
+    ],
+    [
+     78.5,
+     221.8,
+     38.0
+    ]
+   ]
+  },
+  {
+   "name": "div_col_zone",
+   "kind": "crate",
+   "colour": null,
+   "material": "wood",
+   "origin": [
+    95.0,
+    4.2,
+    4.0
+   ],
+   "bounds": [
+    [
+     95.0,
+     4.2,
+     4.0
+    ],
+    [
+     99.0,
+     221.8,
+     38.0
+    ]
+   ]
+  },
+  {
+   "name": "div_col_cards",
+   "kind": "crate",
+   "colour": null,
+   "material": "wood",
+   "origin": [
+    166.0,
+    4.2,
+    4.0
+   ],
+   "bounds": [
+    [
+     166.0,
+     4.2,
+     4.0
+    ],
+    [
+     170.0,
+     110.0,
+     38.0
+    ]
+   ]
+  },
+  {
+   "name": "div_row_1",
+   "kind": "crate",
+   "colour": null,
+   "material": "wood",
+   "origin": [
+    4.2,
+    35.714285714285715,
+    4.0
+   ],
+   "bounds": [
+    [
+     4.2,
+     31.714285714285715,
+     4.0
+    ],
+    [
+     99.0,
+     35.714285714285715,
+     38.0
+    ]
+   ]
+  },
+  {
+   "name": "div_row_2",
+   "kind": "crate",
+   "colour": null,
+   "material": "wood",
+   "origin": [
+    4.2,
+    67.42857142857143,
+    4.0
+   ],
+   "bounds": [
+    [
+     4.2,
+     63.42857142857143,
+     4.0
+    ],
+    [
+     99.0,
+     67.42857142857143,
+     38.0
+    ]
+   ]
+  },
+  {
+   "name": "div_row_3",
+   "kind": "crate",
+   "colour": null,
+   "material": "wood",
+   "origin": [
+    4.2,
+    99.14285714285714,
+    4.0
+   ],
+   "bounds": [
+    [
+     4.2,
+     95.14285714285714,
+     4.0
+    ],
+    [
+     99.0,
+     99.14285714285714,
+     38.0
+    ]
+   ]
+  },
+  {
+   "name": "div_row_4",
+   "kind": "crate",
+   "colour": null,
+   "material": "wood",
+   "origin": [
+    4.2,
+    130.85714285714286,
+    4.0
+   ],
+   "bounds": [
+    [
+     4.2,
+     126.85714285714286,
+     4.0
+    ],
+    [
+     99.0,
+     130.85714285714286,
+     38.0
+    ]
+   ]
+  },
+  {
+   "name": "div_row_5",
+   "kind": "crate",
+   "colour": null,
+   "material": "wood",
+   "origin": [
+    4.2,
+    162.57142857142858,
+    4.0
+   ],
+   "bounds": [
+    [
+     4.2,
+     158.57142857142858,
+     4.0
+    ],
+    [
+     99.0,
+     162.57142857142858,
+     38.0
+    ]
+   ]
+  },
+  {
+   "name": "div_row_6",
+   "kind": "crate",
+   "colour": null,
+   "material": "wood",
+   "origin": [
+    4.2,
+    194.28571428571428,
+    4.0
+   ],
+   "bounds": [
+    [
+     4.2,
+     190.28571428571428,
+     4.0
+    ],
+    [
+     99.0,
+     194.28571428571428,
+     38.0
+    ]
+   ]
+  },
+  {
+   "name": "div_row_zone",
+   "kind": "crate",
+   "colour": null,
+   "material": "wood",
+   "origin": [
+    95.0,
+    110.0,
+    4.0
+   ],
+   "bounds": [
+    [
+     95.0,
+     106.0,
+     4.0
+    ],
+    [
+     308.8,
+     110.0,
+     38.0
+    ]
+   ]
+  },
+  {
+   "name": "lid",
+   "kind": "lid",
+   "colour": null,
+   "material": "wood",
+   "origin": [
+    0,
+    0,
+    56.0
+   ],
+   "bounds": [
+    [
+     7.4,
+     7.4,
+     56.0
+    ],
+    [
+     313.0,
+     218.6,
+     60.0
+    ]
+   ]
+  },
+  {
+   "name": "pad",
+   "kind": "pad",
+   "colour": "#f4f1ea",
+   "material": "paper",
+   "origin": [
+    8.0,
+    8.0,
+    38.2
+   ],
+   "bounds": [
+    [
+     8.0,
+     8.0,
+     38.2
+    ],
+    [
+     305.0,
+     218.0,
+     50.2
+    ]
+   ]
+  },
+  {
+   "name": "token_army_austria",
+   "kind": "token",
+   "colour": "#c0392b",
+   "material": "paint",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     -7.0,
+     -7.0,
+     0.0
+    ],
+    [
+     7.0,
+     7.0,
+     4.0
+    ]
+   ]
+  },
+  {
+   "name": "sym_token_army_austria",
+   "kind": "symbol",
+   "colour": null,
+   "material": "burn",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "token_ship_austria",
+   "kind": "token",
+   "colour": "#c0392b",
+   "material": "paint",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     -10.0,
+     -5.0,
+     0.0
+    ],
+    [
+     10.0,
+     5.0,
+     4.0
+    ]
+   ]
+  },
+  {
+   "name": "sym_token_ship_austria",
+   "kind": "symbol",
+   "colour": null,
+   "material": "burn",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "token_cav_austria",
+   "kind": "token",
+   "colour": "#c0392b",
+   "material": "paint",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     -7.0,
+     -7.0,
+     0.0
+    ],
+    [
+     7.0,
+     7.0,
+     4.0
+    ]
+   ]
+  },
+  {
+   "name": "sym_token_cav_austria",
+   "kind": "symbol",
+   "colour": null,
+   "material": "burn",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "token_army_england",
+   "kind": "token",
+   "colour": "#1f4e9c",
+   "material": "paint",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     -7.0,
+     -7.0,
+     0.0
+    ],
+    [
+     7.0,
+     7.0,
+     4.0
+    ]
+   ]
+  },
+  {
+   "name": "sym_token_army_england",
+   "kind": "symbol",
+   "colour": null,
+   "material": "burn",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "token_ship_england",
+   "kind": "token",
+   "colour": "#1f4e9c",
+   "material": "paint",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     -10.0,
+     -5.0,
+     0.0
+    ],
+    [
+     10.0,
+     5.0,
+     4.0
+    ]
+   ]
+  },
+  {
+   "name": "sym_token_ship_england",
+   "kind": "symbol",
+   "colour": null,
+   "material": "burn",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "token_cav_england",
+   "kind": "token",
+   "colour": "#1f4e9c",
+   "material": "paint",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     -7.0,
+     -7.0,
+     0.0
+    ],
+    [
+     7.0,
+     7.0,
+     4.0
+    ]
+   ]
+  },
+  {
+   "name": "sym_token_cav_england",
+   "kind": "symbol",
+   "colour": null,
+   "material": "burn",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "token_army_france",
+   "kind": "token",
+   "colour": "#4aa3df",
+   "material": "paint",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     -7.0,
+     -7.0,
+     0.0
+    ],
+    [
+     7.0,
+     7.0,
+     4.0
+    ]
+   ]
+  },
+  {
+   "name": "sym_token_army_france",
+   "kind": "symbol",
+   "colour": null,
+   "material": "burn",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "token_ship_france",
+   "kind": "token",
+   "colour": "#4aa3df",
+   "material": "paint",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     -10.0,
+     -5.0,
+     0.0
+    ],
+    [
+     10.0,
+     5.0,
+     4.0
+    ]
+   ]
+  },
+  {
+   "name": "sym_token_ship_france",
+   "kind": "symbol",
+   "colour": null,
+   "material": "burn",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "token_cav_france",
+   "kind": "token",
+   "colour": "#4aa3df",
+   "material": "paint",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     -7.0,
+     -7.0,
+     0.0
+    ],
+    [
+     7.0,
+     7.0,
+     4.0
+    ]
+   ]
+  },
+  {
+   "name": "sym_token_cav_france",
+   "kind": "symbol",
+   "colour": null,
+   "material": "burn",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "token_army_germany",
+   "kind": "token",
+   "colour": "#262626",
+   "material": "paint",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     -7.0,
+     -7.0,
+     0.0
+    ],
+    [
+     7.0,
+     7.0,
+     4.0
+    ]
+   ]
+  },
+  {
+   "name": "sym_token_army_germany",
+   "kind": "symbol",
+   "colour": null,
+   "material": "burn",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "token_ship_germany",
+   "kind": "token",
+   "colour": "#262626",
+   "material": "paint",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     -10.0,
+     -5.0,
+     0.0
+    ],
+    [
+     10.0,
+     5.0,
+     4.0
+    ]
+   ]
+  },
+  {
+   "name": "sym_token_ship_germany",
+   "kind": "symbol",
+   "colour": null,
+   "material": "burn",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "token_cav_germany",
+   "kind": "token",
+   "colour": "#262626",
+   "material": "paint",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     -7.0,
+     -7.0,
+     0.0
+    ],
+    [
+     7.0,
+     7.0,
+     4.0
+    ]
+   ]
+  },
+  {
+   "name": "sym_token_cav_germany",
+   "kind": "symbol",
+   "colour": null,
+   "material": "burn",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "token_army_italy",
+   "kind": "token",
+   "colour": "#2e8b57",
+   "material": "paint",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     -7.0,
+     -7.0,
+     0.0
+    ],
+    [
+     7.0,
+     7.0,
+     4.0
+    ]
+   ]
+  },
+  {
+   "name": "sym_token_army_italy",
+   "kind": "symbol",
+   "colour": null,
+   "material": "burn",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "token_ship_italy",
+   "kind": "token",
+   "colour": "#2e8b57",
+   "material": "paint",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     -10.0,
+     -5.0,
+     0.0
+    ],
+    [
+     10.0,
+     5.0,
+     4.0
+    ]
+   ]
+  },
+  {
+   "name": "sym_token_ship_italy",
+   "kind": "symbol",
+   "colour": null,
+   "material": "burn",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "token_cav_italy",
+   "kind": "token",
+   "colour": "#2e8b57",
+   "material": "paint",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     -7.0,
+     -7.0,
+     0.0
+    ],
+    [
+     7.0,
+     7.0,
+     4.0
+    ]
+   ]
+  },
+  {
+   "name": "sym_token_cav_italy",
+   "kind": "symbol",
+   "colour": null,
+   "material": "burn",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "token_army_russia",
+   "kind": "token",
+   "colour": "#7d3c98",
+   "material": "paint",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     -7.0,
+     -7.0,
+     0.0
+    ],
+    [
+     7.0,
+     7.0,
+     4.0
+    ]
+   ]
+  },
+  {
+   "name": "sym_token_army_russia",
+   "kind": "symbol",
+   "colour": null,
+   "material": "burn",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "token_ship_russia",
+   "kind": "token",
+   "colour": "#7d3c98",
+   "material": "paint",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     -10.0,
+     -5.0,
+     0.0
+    ],
+    [
+     10.0,
+     5.0,
+     4.0
+    ]
+   ]
+  },
+  {
+   "name": "sym_token_ship_russia",
+   "kind": "symbol",
+   "colour": null,
+   "material": "burn",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "token_cav_russia",
+   "kind": "token",
+   "colour": "#7d3c98",
+   "material": "paint",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     -7.0,
+     -7.0,
+     0.0
+    ],
+    [
+     7.0,
+     7.0,
+     4.0
+    ]
+   ]
+  },
+  {
+   "name": "sym_token_cav_russia",
+   "kind": "symbol",
+   "colour": null,
+   "material": "burn",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "token_army_turkey",
+   "kind": "token",
+   "colour": "#e6b800",
+   "material": "paint",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     -7.0,
+     -7.0,
+     0.0
+    ],
+    [
+     7.0,
+     7.0,
+     4.0
+    ]
+   ]
+  },
+  {
+   "name": "sym_token_army_turkey",
+   "kind": "symbol",
+   "colour": null,
+   "material": "burn",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "token_ship_turkey",
+   "kind": "token",
+   "colour": "#e6b800",
+   "material": "paint",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     -10.0,
+     -5.0,
+     0.0
+    ],
+    [
+     10.0,
+     5.0,
+     4.0
+    ]
+   ]
+  },
+  {
+   "name": "sym_token_ship_turkey",
+   "kind": "symbol",
+   "colour": null,
+   "material": "burn",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "token_cav_turkey",
+   "kind": "token",
+   "colour": "#e6b800",
+   "material": "paint",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     -7.0,
+     -7.0,
+     0.0
+    ],
+    [
+     7.0,
+     7.0,
+     4.0
+    ]
+   ]
+  },
+  {
+   "name": "sym_token_cav_turkey",
+   "kind": "symbol",
+   "colour": null,
+   "material": "burn",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "bounds": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "stack_r1_c1_army",
+   "kind": "stack",
+   "colour": "#c0392b",
+   "material": "paint",
+   "origin": [
+    19.25,
+    21.357142857142858,
+    4.0
+   ],
+   "bounds": [
+    [
+     12.25,
+     14.357142857142858,
+     4.0
+    ],
+    [
+     26.25,
+     28.357142857142858,
+     36.0
+    ]
+   ]
+  },
+  {
+   "name": "stack_r1_c2_army",
+   "kind": "stack",
+   "colour": "#c0392b",
+   "material": "paint",
+   "origin": [
+    39.75,
+    21.357142857142858,
+    4.0
+   ],
+   "bounds": [
+    [
+     32.75,
+     14.357142857142858,
+     4.0
+    ],
+    [
+     46.75,
+     28.357142857142858,
+     36.0
+    ]
+   ]
+  },
+  {
+   "name": "stack_r1_c3_ship",
+   "kind": "stack",
+   "colour": "#c0392b",
+   "material": "paint",
+   "origin": [
+    63.25,
+    21.357142857142858,
+    4.0
+   ],
+   "bounds": [
+    [
+     53.25,
+     16.357142857142858,
+     4.0
+    ],
+    [
+     73.25,
+     26.357142857142858,
+     36.0
+    ]
+   ]
+  },
+  {
+   "name": "stack_r1_c4_cav",
+   "kind": "stack",
+   "colour": "#c0392b",
+   "material": "paint",
+   "origin": [
+    86.75,
+    21.357142857142858,
+    4.0
+   ],
+   "bounds": [
+    [
+     79.75,
+     14.357142857142858,
+     4.0
+    ],
+    [
+     93.75,
+     28.357142857142858,
+     20.0
+    ]
+   ]
+  },
+  {
+   "name": "stack_r2_c1_army",
+   "kind": "stack",
+   "colour": "#1f4e9c",
+   "material": "paint",
+   "origin": [
+    19.25,
+    49.57142857142857,
+    4.0
+   ],
+   "bounds": [
+    [
+     12.25,
+     42.57142857142857,
+     4.0
+    ],
+    [
+     26.25,
+     56.57142857142857,
+     36.0
+    ]
+   ]
+  },
+  {
+   "name": "stack_r2_c2_army",
+   "kind": "stack",
+   "colour": "#1f4e9c",
+   "material": "paint",
+   "origin": [
+    39.75,
+    49.57142857142857,
+    4.0
+   ],
+   "bounds": [
+    [
+     32.75,
+     42.57142857142857,
+     4.0
+    ],
+    [
+     46.75,
+     56.57142857142857,
+     36.0
+    ]
+   ]
+  },
+  {
+   "name": "stack_r2_c3_ship",
+   "kind": "stack",
+   "colour": "#1f4e9c",
+   "material": "paint",
+   "origin": [
+    63.25,
+    49.57142857142857,
+    4.0
+   ],
+   "bounds": [
+    [
+     53.25,
+     44.57142857142857,
+     4.0
+    ],
+    [
+     73.25,
+     54.57142857142857,
+     36.0
+    ]
+   ]
+  },
+  {
+   "name": "stack_r2_c4_cav",
+   "kind": "stack",
+   "colour": "#1f4e9c",
+   "material": "paint",
+   "origin": [
+    86.75,
+    49.57142857142857,
+    4.0
+   ],
+   "bounds": [
+    [
+     79.75,
+     42.57142857142857,
+     4.0
+    ],
+    [
+     93.75,
+     56.57142857142857,
+     20.0
+    ]
+   ]
+  },
+  {
+   "name": "stack_r3_c1_army",
+   "kind": "stack",
+   "colour": "#4aa3df",
+   "material": "paint",
+   "origin": [
+    19.25,
+    81.28571428571428,
+    4.0
+   ],
+   "bounds": [
+    [
+     12.25,
+     74.28571428571428,
+     4.0
+    ],
+    [
+     26.25,
+     88.28571428571428,
+     36.0
+    ]
+   ]
+  },
+  {
+   "name": "stack_r3_c2_army",
+   "kind": "stack",
+   "colour": "#4aa3df",
+   "material": "paint",
+   "origin": [
+    39.75,
+    81.28571428571428,
+    4.0
+   ],
+   "bounds": [
+    [
+     32.75,
+     74.28571428571428,
+     4.0
+    ],
+    [
+     46.75,
+     88.28571428571428,
+     36.0
+    ]
+   ]
+  },
+  {
+   "name": "stack_r3_c3_ship",
+   "kind": "stack",
+   "colour": "#4aa3df",
+   "material": "paint",
+   "origin": [
+    63.25,
+    81.28571428571428,
+    4.0
+   ],
+   "bounds": [
+    [
+     53.25,
+     76.28571428571428,
+     4.0
+    ],
+    [
+     73.25,
+     86.28571428571428,
+     36.0
+    ]
+   ]
+  },
+  {
+   "name": "stack_r3_c4_cav",
+   "kind": "stack",
+   "colour": "#4aa3df",
+   "material": "paint",
+   "origin": [
+    86.75,
+    81.28571428571428,
+    4.0
+   ],
+   "bounds": [
+    [
+     79.75,
+     74.28571428571428,
+     4.0
+    ],
+    [
+     93.75,
+     88.28571428571428,
+     20.0
+    ]
+   ]
+  },
+  {
+   "name": "stack_r4_c1_army",
+   "kind": "stack",
+   "colour": "#262626",
+   "material": "paint",
+   "origin": [
+    19.25,
+    113.0,
+    4.0
+   ],
+   "bounds": [
+    [
+     12.25,
+     106.0,
+     4.0
+    ],
+    [
+     26.25,
+     120.0,
+     36.0
+    ]
+   ]
+  },
+  {
+   "name": "stack_r4_c2_army",
+   "kind": "stack",
+   "colour": "#262626",
+   "material": "paint",
+   "origin": [
+    39.75,
+    113.0,
+    4.0
+   ],
+   "bounds": [
+    [
+     32.75,
+     106.0,
+     4.0
+    ],
+    [
+     46.75,
+     120.0,
+     36.0
+    ]
+   ]
+  },
+  {
+   "name": "stack_r4_c3_ship",
+   "kind": "stack",
+   "colour": "#262626",
+   "material": "paint",
+   "origin": [
+    63.25,
+    113.0,
+    4.0
+   ],
+   "bounds": [
+    [
+     53.25,
+     108.0,
+     4.0
+    ],
+    [
+     73.25,
+     118.0,
+     36.0
+    ]
+   ]
+  },
+  {
+   "name": "stack_r4_c4_cav",
+   "kind": "stack",
+   "colour": "#262626",
+   "material": "paint",
+   "origin": [
+    86.75,
+    113.0,
+    4.0
+   ],
+   "bounds": [
+    [
+     79.75,
+     106.0,
+     4.0
+    ],
+    [
+     93.75,
+     120.0,
+     20.0
+    ]
+   ]
+  },
+  {
+   "name": "stack_r5_c1_army",
+   "kind": "stack",
+   "colour": "#2e8b57",
+   "material": "paint",
+   "origin": [
+    19.25,
+    144.71428571428572,
+    4.0
+   ],
+   "bounds": [
+    [
+     12.25,
+     137.71428571428572,
+     4.0
+    ],
+    [
+     26.25,
+     151.71428571428572,
+     36.0
+    ]
+   ]
+  },
+  {
+   "name": "stack_r5_c2_army",
+   "kind": "stack",
+   "colour": "#2e8b57",
+   "material": "paint",
+   "origin": [
+    39.75,
+    144.71428571428572,
+    4.0
+   ],
+   "bounds": [
+    [
+     32.75,
+     137.71428571428572,
+     4.0
+    ],
+    [
+     46.75,
+     151.71428571428572,
+     36.0
+    ]
+   ]
+  },
+  {
+   "name": "stack_r5_c3_ship",
+   "kind": "stack",
+   "colour": "#2e8b57",
+   "material": "paint",
+   "origin": [
+    63.25,
+    144.71428571428572,
+    4.0
+   ],
+   "bounds": [
+    [
+     53.25,
+     139.71428571428572,
+     4.0
+    ],
+    [
+     73.25,
+     149.71428571428572,
+     36.0
+    ]
+   ]
+  },
+  {
+   "name": "stack_r5_c4_cav",
+   "kind": "stack",
+   "colour": "#2e8b57",
+   "material": "paint",
+   "origin": [
+    86.75,
+    144.71428571428572,
+    4.0
+   ],
+   "bounds": [
+    [
+     79.75,
+     137.71428571428572,
+     4.0
+    ],
+    [
+     93.75,
+     151.71428571428572,
+     20.0
+    ]
+   ]
+  },
+  {
+   "name": "stack_r6_c1_army",
+   "kind": "stack",
+   "colour": "#7d3c98",
+   "material": "paint",
+   "origin": [
+    19.25,
+    176.42857142857144,
+    4.0
+   ],
+   "bounds": [
+    [
+     12.25,
+     169.42857142857144,
+     4.0
+    ],
+    [
+     26.25,
+     183.42857142857144,
+     36.0
+    ]
+   ]
+  },
+  {
+   "name": "stack_r6_c2_army",
+   "kind": "stack",
+   "colour": "#7d3c98",
+   "material": "paint",
+   "origin": [
+    39.75,
+    176.42857142857144,
+    4.0
+   ],
+   "bounds": [
+    [
+     32.75,
+     169.42857142857144,
+     4.0
+    ],
+    [
+     46.75,
+     183.42857142857144,
+     36.0
+    ]
+   ]
+  },
+  {
+   "name": "stack_r6_c3_ship",
+   "kind": "stack",
+   "colour": "#7d3c98",
+   "material": "paint",
+   "origin": [
+    63.25,
+    176.42857142857144,
+    4.0
+   ],
+   "bounds": [
+    [
+     53.25,
+     171.42857142857144,
+     4.0
+    ],
+    [
+     73.25,
+     181.42857142857144,
+     36.0
+    ]
+   ]
+  },
+  {
+   "name": "stack_r6_c4_cav",
+   "kind": "stack",
+   "colour": "#7d3c98",
+   "material": "paint",
+   "origin": [
+    86.75,
+    176.42857142857144,
+    4.0
+   ],
+   "bounds": [
+    [
+     79.75,
+     169.42857142857144,
+     4.0
+    ],
+    [
+     93.75,
+     183.42857142857144,
+     20.0
+    ]
+   ]
+  },
+  {
+   "name": "stack_r7_c1_army",
+   "kind": "stack",
+   "colour": "#e6b800",
+   "material": "paint",
+   "origin": [
+    19.25,
+    204.64285714285714,
+    4.0
+   ],
+   "bounds": [
+    [
+     12.25,
+     197.64285714285714,
+     4.0
+    ],
+    [
+     26.25,
+     211.64285714285714,
+     36.0
+    ]
+   ]
+  },
+  {
+   "name": "stack_r7_c2_army",
+   "kind": "stack",
+   "colour": "#e6b800",
+   "material": "paint",
+   "origin": [
+    39.75,
+    204.64285714285714,
+    4.0
+   ],
+   "bounds": [
+    [
+     32.75,
+     197.64285714285714,
+     4.0
+    ],
+    [
+     46.75,
+     211.64285714285714,
+     36.0
+    ]
+   ]
+  },
+  {
+   "name": "stack_r7_c3_ship",
+   "kind": "stack",
+   "colour": "#e6b800",
+   "material": "paint",
+   "origin": [
+    63.25,
+    204.64285714285714,
+    4.0
+   ],
+   "bounds": [
+    [
+     53.25,
+     199.64285714285714,
+     4.0
+    ],
+    [
+     73.25,
+     209.64285714285714,
+     36.0
+    ]
+   ]
+  },
+  {
+   "name": "stack_r7_c4_cav",
+   "kind": "stack",
+   "colour": "#e6b800",
+   "material": "paint",
+   "origin": [
+    86.75,
+    204.64285714285714,
+    4.0
+   ],
+   "bounds": [
+    [
+     79.75,
+     197.64285714285714,
+     4.0
+    ],
+    [
+     93.75,
+     211.64285714285714,
+     20.0
+    ]
+   ]
+  }
+ ],
+ "summary": {
+  "thickness": 4.0,
+  "kerf": 0.15,
+  "outer_mm": [
+   313.0,
+   226.0,
+   64.2
+  ],
+  "inner_mm": [
+   305.0,
+   218.0,
+   34.0
+  ],
+  "pad_mm": [
+   297.0,
+   210.0
+  ],
+  "pad_space_h": 14.0,
+  "lid_mm": [
+   305.6,
+   211.2
+  ],
+  "cells_per_row": 4,
+  "rows": 7
+ },
+ "colours": [
+  [
+   "Red",
+   "#c0392b"
+  ],
+  [
+   "Dark blue",
+   "#1f4e9c"
+  ],
+  [
+   "Light blue",
+   "#4aa3df"
+  ],
+  [
+   "Black",
+   "#262626"
+  ],
+  [
+   "Green",
+   "#2e8b57"
+  ],
+  [
+   "Purple",
+   "#7d3c98"
+  ],
+  [
+   "Yellow",
+   "#e6b800"
+  ]
+ ],
+ "powers": [
+  [
+   "Austria",
+   "Red",
+   "#c0392b"
+  ],
+  [
+   "England",
+   "Dark blue",
+   "#1f4e9c"
+  ],
+  [
+   "France",
+   "Light blue",
+   "#4aa3df"
+  ],
+  [
+   "Germany",
+   "Black",
+   "#262626"
+  ],
+  [
+   "Italy",
+   "Green",
+   "#2e8b57"
+  ],
+  [
+   "Russia",
+   "Purple",
+   "#7d3c98"
+  ],
+  [
+   "Turkey",
+   "Yellow",
+   "#e6b800"
+  ]
+ ],
+ "steps": [
+  {
+   "id": "bottom",
+   "title": "Bottom plate",
+   "text": "Lay the bottom plate flat on the table, smooth side up.",
+   "glue": false,
+   "moves": [
+    {
+     "names": [
+      "bottom"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 0
+    }
+   ]
+  },
+  {
+   "id": "front",
+   "title": "Front wall",
+   "text": "Press the front wall onto the bottom plate: its tabs drop into the slots. Add glue to the tabs.",
+   "glue": true,
+   "moves": [
+    {
+     "names": [
+      "wall_front"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 40
+    }
+   ]
+  },
+  {
+   "id": "left",
+   "title": "Left wall",
+   "text": "Slide the left wall in from the side. Its corner fingers interlock with the front wall while its tabs slide into the bottom plate.",
+   "glue": true,
+   "moves": [
+    {
+     "names": [
+      "wall_left"
+     ],
+     "direction": [
+      1,
+      0,
+      0
+     ],
+     "dist": 40
+    }
+   ]
+  },
+  {
+   "id": "back",
+   "title": "Back wall",
+   "text": "Slide the back wall in from behind.",
+   "glue": true,
+   "moves": [
+    {
+     "names": [
+      "wall_back"
+     ],
+     "direction": [
+      0,
+      -1,
+      0
+     ],
+     "dist": 40
+    }
+   ]
+  },
+  {
+   "id": "right",
+   "title": "Right wall",
+   "text": "Last wall: slide it in from the right so both corners close. Check squareness, wipe off glue squeeze-out and let it dry.",
+   "glue": true,
+   "moves": [
+    {
+     "names": [
+      "wall_right"
+     ],
+     "direction": [
+      -1,
+      0,
+      0
+     ],
+     "dist": 40
+    }
+   ]
+  },
+  {
+   "id": "crate_cols",
+   "title": "Long dividers",
+   "text": "Stand the 5 long dividers (slots facing UP) in the box. No glue - the crate stays removable.",
+   "glue": false,
+   "moves": [
+    {
+     "names": [
+      "div_col_1"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 60
+    },
+    {
+     "names": [
+      "div_col_2"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 60
+    },
+    {
+     "names": [
+      "div_col_3"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 60
+    },
+    {
+     "names": [
+      "div_col_zone"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 60
+    },
+    {
+     "names": [
+      "div_col_cards"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 60
+    }
+   ]
+  },
+  {
+   "id": "crate_rows",
+   "title": "Short dividers",
+   "text": "Lower each short divider (slots facing DOWN) onto the long dividers; the half-lap slots lock into each other.",
+   "glue": false,
+   "moves": [
+    {
+     "names": [
+      "div_row_1"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 60
+    },
+    {
+     "names": [
+      "div_row_2"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 60
+    },
+    {
+     "names": [
+      "div_row_3"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 60
+    },
+    {
+     "names": [
+      "div_row_4"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 60
+    },
+    {
+     "names": [
+      "div_row_5"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 60
+    },
+    {
+     "names": [
+      "div_row_6"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 60
+    },
+    {
+     "names": [
+      "div_row_zone"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 60
+    }
+   ]
+  },
+  {
+   "id": "ledge",
+   "title": "Ledge frame",
+   "text": "Glue the U-shaped ledge frame onto the wall tops (open side to the RIGHT): the wall tabs go through its notches. The lid will rest on it.",
+   "glue": true,
+   "moves": [
+    {
+     "names": [
+      "ledge_frame"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 40
+    }
+   ]
+  },
+  {
+   "id": "spacer",
+   "title": "Spacer frame",
+   "text": "Glue the second U-frame on top of the ledge. Its opening is the lid groove.",
+   "glue": true,
+   "moves": [
+    {
+     "names": [
+      "spacer_frame"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 40
+    }
+   ]
+  },
+  {
+   "id": "lip",
+   "title": "Lip frame",
+   "text": "Use the lid as a gauge: lay it in the groove wrapped in one sheet of printer paper, glue the lip frame onto the spacer over it (the paper leaves ~0.2 mm of play) and pull the lid out again before the glue sets.",
+   "glue": true,
+   "moves": [
+    {
+     "names": [
+      "lip_frame"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 40
+    }
+   ]
+  },
+  {
+   "id": "pieces",
+   "title": "Fill with tokens",
+   "text": "Lay the tokens in stacks, one colour per row (front to back). All stacks can be lifted straight out later.",
+   "glue": false,
+   "moves": [
+    {
+     "names": [
+      "stack_r1_c1_army"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 70
+    },
+    {
+     "names": [
+      "stack_r1_c2_army"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 70
+    },
+    {
+     "names": [
+      "stack_r1_c3_ship"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 70
+    },
+    {
+     "names": [
+      "stack_r1_c4_cav"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 70
+    },
+    {
+     "names": [
+      "stack_r2_c1_army"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 70
+    },
+    {
+     "names": [
+      "stack_r2_c2_army"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 70
+    },
+    {
+     "names": [
+      "stack_r2_c3_ship"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 70
+    },
+    {
+     "names": [
+      "stack_r2_c4_cav"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 70
+    },
+    {
+     "names": [
+      "stack_r3_c1_army"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 70
+    },
+    {
+     "names": [
+      "stack_r3_c2_army"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 70
+    },
+    {
+     "names": [
+      "stack_r3_c3_ship"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 70
+    },
+    {
+     "names": [
+      "stack_r3_c4_cav"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 70
+    },
+    {
+     "names": [
+      "stack_r4_c1_army"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 70
+    },
+    {
+     "names": [
+      "stack_r4_c2_army"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 70
+    },
+    {
+     "names": [
+      "stack_r4_c3_ship"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 70
+    },
+    {
+     "names": [
+      "stack_r4_c4_cav"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 70
+    },
+    {
+     "names": [
+      "stack_r5_c1_army"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 70
+    },
+    {
+     "names": [
+      "stack_r5_c2_army"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 70
+    },
+    {
+     "names": [
+      "stack_r5_c3_ship"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 70
+    },
+    {
+     "names": [
+      "stack_r5_c4_cav"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 70
+    },
+    {
+     "names": [
+      "stack_r6_c1_army"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 70
+    },
+    {
+     "names": [
+      "stack_r6_c2_army"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 70
+    },
+    {
+     "names": [
+      "stack_r6_c3_ship"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 70
+    },
+    {
+     "names": [
+      "stack_r6_c4_cav"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 70
+    },
+    {
+     "names": [
+      "stack_r7_c1_army"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 70
+    },
+    {
+     "names": [
+      "stack_r7_c2_army"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 70
+    },
+    {
+     "names": [
+      "stack_r7_c3_ship"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 70
+    },
+    {
+     "names": [
+      "stack_r7_c4_cav"
+     ],
+     "direction": [
+      0,
+      0,
+      -1
+     ],
+     "dist": 70
+    }
+   ]
+  },
+  {
+   "id": "pad",
+   "title": "A4 pad",
+   "text": "Slide an A4 pad (or paper) in from the right. It lies on top of the piece layer, under the ledge.",
+   "glue": false,
+   "moves": [
+    {
+     "names": [
+      "pad"
+     ],
+     "direction": [
+      -1,
+      0,
+      0
+     ],
+     "dist": 333.0
+    }
+   ]
+  },
+  {
+   "id": "lid",
+   "title": "Lid",
+   "text": "Slide the lid in from the right until it stops. Either side up - pull it out with a finger in the hole, turn it over, slide it back in to change the game.",
+   "glue": false,
+   "moves": [
+    {
+     "names": [
+      "lid"
+     ],
+     "direction": [
+      -1,
+      0,
+      0
+     ],
+     "dist": 333.0
+    }
+   ]
+  }
+ ],
+ "lid": {
+  "bounds": [
+   7.4,
+   7.4,
+   313.0,
+   218.6
+  ],
+  "z": 56.0,
+  "t": 4.0,
+  "hole": [
+   297.0,
+   113.0
+  ]
+ },
+ "box": {
+  "x": 313.0,
+  "y": 226.0,
+  "z": 64.2
+ }
+}
